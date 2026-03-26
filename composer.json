@@ -1,0 +1,17 @@
+{
+    "name": "public-showcase/attendance-ops-sample",
+    "autoload": {
+        "psr-4": {
+            "Petermurray\\NfcAttendance\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "showcase-author",
+            "email": "dev@example.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^6.11"
+    }
+}

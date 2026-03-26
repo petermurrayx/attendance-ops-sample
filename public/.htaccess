@@ -1,0 +1,8 @@
+RewriteEngine On
+
+# Forward Authorization header to PHP (common FastCGI/Proxy setups)
+RewriteCond %{HTTP:Authorization} . 
+RewriteRule ^ - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+# Some hosts need this too:
+SetEnvIfNoCase Authorization "^(.*)" HTTP_AUTHORIZATION=$1
